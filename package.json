@@ -1,0 +1,12 @@
+{
+  "name": "kinetic",
+  "version": "1.0.0",
+  "description": "Spatial Adaptaion and Movement Quality Evaluation for Choreographgy",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
