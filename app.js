@@ -23,7 +23,7 @@ async function init() {
     },
     runningMode: "VIDEO"
   });
-  status.innerText = "✅ MediaPipe Pose + One-Euro Smoother ready. Choose a dance video.";
+  status.innerText = "MediaPipe Pose + One-Euro Smoother ready. Choose a dance video.";
   btnRun.disabled = false;
 }
 
@@ -42,7 +42,7 @@ btnRun.onclick = () => {
 
   const processFrame = () => {
     if (videoEl.paused || videoEl.ended) {
-      status.innerText = `✅ Complete! Extracted & smoothed 33 landmarks across ${smoothedFrames.length} frames.`;
+      status.innerText = `Complete! Extracted & smoothed 33 landmarks across ${smoothedFrames.length} frames.`;
       console.log("Smoothed Frame 0:", smoothedFrames[0]);
       return;
     }
