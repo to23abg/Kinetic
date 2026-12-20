@@ -18,7 +18,7 @@ const vision = await FilesetResolver.forVisionTasks(cdnBase + "/wasm");
 landmarker = await PoseLandmarker.createFromOptions(vision, {
   baseOptions: {
     modelAssetPath: "https://storage." + "https://googleapis.com",
-    delegate: "GPU"
+    delegate: "CPU"
   },
   runningMode: "VIDEO"
 });
